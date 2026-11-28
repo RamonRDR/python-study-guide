@@ -543,20 +543,30 @@ def validate_visual_assets() -> list[str]:
             continue
         try:
             if (svg_relative, png_relative) in PRESENTATION_SVG_PNG_PAIRS:
-                raw = svg_path.read_bytes()
-                if re.search(rb"<!\s*(?:DOCTYPE|ENTITY)|<\?", raw, re.IGNORECASE):
+                # Decode strictly before scanning and parse that same text.
+                # UTF-16/32 and embedded NULs must not bypass the XML token check.
+                source = svg_path.read_bytes().decode("utf-8")
+                if "\x00" in source:
+                    errors.append(f"{svg_relative} must be UTF-8 XML without NUL characters.")
+                    continue
+                if re.search(r"<!\s*(?:DOCTYPE|ENTITY)|<\?", source, re.IGNORECASE):
                     errors.append(f"{svg_relative} contains a forbidden XML declaration or processing instruction.")
                     continue
-                root = ET.fromstring(raw)
+                root = ET.fromstring(source)
                 for element in root.iter():
                     if element.tag not in {f"{{http://www.w3.org/2000/svg}}{tag}" for tag in PRESENTATION_SVG_TAGS}:
                         errors.append(f"{svg_relative} contains a forbidden presentation SVG element: {element.tag}")
                     for attribute, value in element.attrib.items():
                         if attribute not in PRESENTATION_SVG_ATTRIBUTES or re.search(r"url\s*\(", value, re.IGNORECASE):
                             errors.append(f"{svg_relative} contains a forbidden presentation SVG attribute: {attribute}")
+                        # The approved vectors use literal solid colors only. A
+                        # positive paint grammar excludes CSS escapes, comments,
+                        # functions, and resource references after XML decoding.
+                        elif attribute in {"fill", "stroke"} and not re.fullmatch(r"(?:none|#[0-9a-fA-F]{3}|#[0-9a-fA-F]{6})", value):
+                            errors.append(f"{svg_relative} contains a forbidden presentation SVG paint value: {attribute}")
             else:
                 root = ET.parse(svg_path).getroot()
-        except (OSError, ET.ParseError) as error:
+        except (OSError, UnicodeDecodeError, ET.ParseError) as error:
             errors.append(f"Invalid SVG asset {svg_relative}: {error}")
             continue
         try:

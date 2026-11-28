@@ -87,6 +87,36 @@ class VisualAssetValidationTests(unittest.TestCase):
                     path.write_text(original.replace("</svg>", payload + "</svg>"), encoding="utf-8")
                     self.assertTrue(any("forbidden presentation SVG" in error for error in self.validate(root)))
 
+    def test_presentation_vector_rejects_non_utf8_and_processing_instructions(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            self.create_valid_assets(root)
+            path = root / "docs/assets/learning-hub/logo-mark.svg"
+            original = path.read_text(encoding="utf-8")
+            stylesheet = '<?xml-stylesheet type="text/css" href="https://example.invalid/style.css"?>'
+            for encoding in ("utf-8", "utf-16", "utf-16-le", "utf-16-be", "utf-32"):
+                with self.subTest(encoding=encoding):
+                    path.write_bytes((stylesheet + original).encode(encoding))
+                    self.assertTrue(self.validate(root))
+            path.write_bytes(original.encode("utf-16"))
+            self.assertTrue(self.validate(root))
+
+    def test_presentation_vector_accepts_only_literal_solid_paint(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            self.create_valid_assets(root)
+            path = root / "docs/assets/learning-hub/logo-mark.svg"
+            original = path.read_text(encoding="utf-8")
+            for attribute in ("fill", "stroke"):
+                for value in (r"u\72l(https://example.invalid/a)", "u&#92;72l(https://example.invalid/a)", "var(--paint)", "url(#paint)", "currentColor"):
+                    with self.subTest(attribute=attribute, value=value):
+                        path.write_text(original.replace('fill="#000"', f'{attribute}="{value}"'), encoding="utf-8")
+                        self.assertTrue(any("forbidden presentation SVG" in error for error in self.validate(root)))
+                for value in ("#000", "#3776AB", "none"):
+                    with self.subTest(attribute=attribute, value=value):
+                        path.write_text(original.replace('fill="#000"', f'{attribute}="{value}"'), encoding="utf-8")
+                        self.assertEqual(self.validate(root), [])
+
     def test_presentation_vector_rejects_dimension_mismatch(self) -> None:
         with tempfile.TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory)
