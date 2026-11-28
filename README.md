@@ -17,6 +17,7 @@
 <p align="center"><strong>Ramon Rodriguez Learning Hub</strong><br/><sub>Explore. Learn. Build.</sub></p>
 <p align="center">
   <a href="README.md" title="Current guide"><img src="docs/assets/learning-hub/study-python-en.svg" alt="Study Python (Current guide)" width="207" height="34" /></a>
+  <a href="https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/README.md"><img src="docs/assets/learning-hub/study-git-en.svg" alt="Study Git" width="207" height="34" /></a>
   <br/><sub>Current guide: Python</sub>
 </p>
 <!-- learning-hub:end -->
