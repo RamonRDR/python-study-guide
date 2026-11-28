@@ -58,17 +58,17 @@
 <p align="center"><strong>Pruebas y ejecución</strong></p>
 
 <p align="center">
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Quality unittest 183 passing" src="https://img.shields.io/badge/Quality%20unittest-183%20passing-2E7D32" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Engineering tests 7 passing" src="https://img.shields.io/badge/Engineering%20tests-7%20passing-2E7D32" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="pytest Linux 406 passing" src="https://img.shields.io/badge/pytest%20Linux-406%20passing-2E7D32?logo=pytest&amp;logoColor=white" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Linux 1 skipped" src="https://img.shields.io/badge/Linux-1%20skipped-6C757D" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Quality unittest 187 passing" src="https://img.shields.io/badge/Quality%20unittest-187%20passing-2E7D32" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Engineering tests 7 passing" src="https://img.shields.io/badge/Engineering%20tests-7%20passing-2E7D32" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="pytest Linux 406 passing" src="https://img.shields.io/badge/pytest%20Linux-406%20passing-2E7D32?logo=pytest&amp;logoColor=white" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Linux 1 skipped" src="https://img.shields.io/badge/Linux-1%20skipped-6C757D" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="File Organizer Windows 63 passing" src="https://img.shields.io/badge/File%20Organizer%20Windows-63%20passing-2E7D32?logo=pytest&amp;logoColor=white" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="File Organizer Windows 17 skipped" src="https://img.shields.io/badge/File%20Organizer%20Windows-17%20skipped-6C757D" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Examples 210 passed" src="https://img.shields.io/badge/Examples-210%20passed-2E7D32" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="compileall passed" src="https://img.shields.io/badge/compileall-passed-2E7D32?logo=python&amp;logoColor=white" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="File Organizer Windows 63 passing" src="https://img.shields.io/badge/File%20Organizer%20Windows-63%20passing-2E7D32?logo=pytest&amp;logoColor=white" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="File Organizer Windows 17 skipped" src="https://img.shields.io/badge/File%20Organizer%20Windows-17%20skipped-6C757D" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Examples 210 passed" src="https://img.shields.io/badge/Examples-210%20passed-2E7D32" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="compileall passed" src="https://img.shields.io/badge/compileall-passed-2E7D32?logo=python&amp;logoColor=white" /></a>
 </p>
 
 <hr />
@@ -76,17 +76,17 @@
 <p align="center"><strong>Documentación e integridad del repositorio</strong></p>
 
 <p align="center">
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Markdown links 9318 checked" src="https://img.shields.io/badge/Markdown%20links-9318%20checked-2486C4" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Markdown docs 583 checked" src="https://img.shields.io/badge/Markdown%20docs-583%20checked-2486C4" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Chapter navigation 345 documents" src="https://img.shields.io/badge/Chapter%20navigation-345%20documents-2E7D32" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Documentation parity passed" src="https://img.shields.io/badge/Documentation%20parity-passed-2E7D32" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Markdown links 9354 checked" src="https://img.shields.io/badge/Markdown%20links-9354%20checked-2486C4" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Markdown docs 583 checked" src="https://img.shields.io/badge/Markdown%20docs-583%20checked-2486C4" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Chapter navigation 345 documents" src="https://img.shields.io/badge/Chapter%20navigation-345%20documents-2E7D32" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Documentation parity passed" src="https://img.shields.io/badge/Documentation%20parity-passed-2E7D32" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Repository structure valid" src="https://img.shields.io/badge/Repository%20structure-valid-2E7D32" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Curriculum manifest validated" src="https://img.shields.io/badge/Curriculum%20manifest-validated-2E7D32" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Assessment inventory validated" src="https://img.shields.io/badge/Assessment%20inventory-validated-2E7D32" /></a>
-  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698"><img alt="Immutable content 959 paths" src="https://img.shields.io/badge/Immutable%20content-959%20paths-2E7D32" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Repository structure valid" src="https://img.shields.io/badge/Repository%20structure-valid-2E7D32" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Curriculum manifest validated" src="https://img.shields.io/badge/Curriculum%20manifest-validated-2E7D32" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Assessment inventory validated" src="https://img.shields.io/badge/Assessment%20inventory-validated-2E7D32" /></a>
+  <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648"><img alt="Immutable content 959 paths" src="https://img.shields.io/badge/Immutable%20content-959%20paths-2E7D32" /></a>
 </p>
 
 <hr />
@@ -98,7 +98,7 @@
   <a href="https://github.com/RamonRDR/python-study-guide/tree/main/docs/ai-assisted-development"><img alt="ChatGPT / Codex AI-assisted" src="https://img.shields.io/badge/ChatGPT%20%2F%20Codex-AI--assisted-412991?logo=openai&amp;logoColor=white" /></a>
 </p>
 
-<sub>Resultados verificados: <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46093278698">GitHub Actions ejecución 46093278698 (28/11/2026 UTC)</a>, main posterior al merge <code>55e9ea1</code>. Los recuentos no son en tiempo real. Windows corresponde al subconjunto File Organizer de la suite Linux de proyectos; no sumes los resultados. Las cifras de enlaces internos y documentos Markdown corresponden al verificador de enlaces, no a la disponibilidad de URLs externas. Las insignias de dependencias representan rangos compatibles, no un lockfile. La insignia de contenido inmutable se refiere a 959 rutas canónicas comparadas con el contenido histórico.</sub>
+<sub>Resultados verificados: <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648">GitHub Actions ejecución 46165300648 (28/11/2026 UTC)</a>, main posterior al merge <code>6a2a7e4</code>. Los recuentos no son en tiempo real. Windows corresponde al subconjunto File Organizer de la suite Linux de proyectos; no sumes los resultados. Las cifras de enlaces internos y documentos Markdown corresponden al verificador de enlaces, no a la disponibilidad de URLs externas. Las insignias de dependencias representan rangos compatibles, no un lockfile. La insignia de contenido inmutable se refiere a 959 rutas canónicas comparadas con el contenido histórico.</sub>
 <!-- technical-badges:end -->
 
 </div>
