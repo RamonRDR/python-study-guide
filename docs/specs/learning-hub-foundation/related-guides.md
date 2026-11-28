@@ -1,20 +1,25 @@
 # Related guide integration register
 
-[🇺🇸 English](related-guides.md) · [🇧🇷 Português](related-guides.pt-BR.md) · [🇪🇸 Español](related-guides.es.md)
+[English](related-guides.md) · [Português](related-guides.pt-BR.md) · [Español](related-guides.es.md)
 
-Status: planned, not published. The maintainer approved independent, reciprocal guides. Python Study Guide owns Python-specific onboarding and workflow examples; the future Git Study Guide owns language-neutral Git, GitHub/GitLab and CI/CD depth. No external guide is required to complete Python. The proposed repository slug is `git-study-guide`; do not publish a URL until the repository and the target lesson exist.
+Published Git Study Guide v1.0.0. Optional references below connect published Python v2.0.0 topics to published Git content; both guides remain independently usable. The mapping is navigable from the current README and does not alter frozen lessons, manifests or tags. Reverse documentation in Git is a separate PR, not yet confirmed.
 
-| Python-side source | Future Git-side topic | State |
+| Topic | Python source (v2.0.0) | Git complement (v1.0.0) |
 | --- | --- | --- |
-| `README.md` | Guide introduction | Pending publication |
-| `getting-started/README.md` | Git installation and basic workflow | Pending publication |
-| `getting-started/04-virtual-environments/README.md` | Ignore rules and generated environments | Pending publication |
-| `getting-started/05-packages-and-dependencies/README.md` | Dependency files and reproducibility | Pending publication |
-| `getting-started/06-git-and-version-control/README.md` | Git fundamentals, remotes, safe recovery | Pending publication |
-| `manual-programming-practices/04-professional-workflow/README.md` | Professional branch/PR/test/review workflow | Pending publication |
-| `CONTRIBUTING.md` | Contributor workflow | Pending publication |
-| `docs/ai-assisted-development/README.en.md` | AI-assisted review and CI | Pending publication |
-| `docs/roadmap.en.md` | Cross-guide roadmap | Pending publication |
-| Future consumer contract | Independent manifest and related-guide navigation | Pending publication |
+| Install Git | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/getting-started/01-install-git/README.md) |
+| Ignore generated environments | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/04-virtual-environments/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/05-ignore-and-review/README.md) |
+| Track dependency declarations | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/05-packages-and-dependencies/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/02-status-add-commit/README.md) |
+| Version control fundamentals | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/06-git-and-version-control/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/fundamentals/01-version-control/README.md) |
+| Remote repositories | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/06-git-and-version-control/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/remote-repositories/01-remote-concepts/README.md) |
+| Safe recovery | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/06-git-and-version-control/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/history-and-recovery/01-recovery-safety/README.md) |
+| Branch-based workflow | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/04-professional-workflow/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/01-feature-branch-workflow/README.md) |
+| Specification-driven development | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/02-specification-driven-development/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/09-spec-driven-development/README.md) |
+| Test-driven development | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/03-test-driven-development/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/10-test-driven-development/README.md) |
+| Automated quality checks | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/04-professional-workflow/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/03-github-actions/README.md) |
+| Contribution and review | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/CONTRIBUTING.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/github/04-pull-requests-and-review/README.md) |
+| AI-assisted review | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/ai-assisted-development/README.en.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/11-ai-assisted-development/README.md) |
+| Curriculum roadmap | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/roadmap.en.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/roadmap.md) |
+| Independent integration contracts | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.md) |
+| Guide introduction | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/README.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/README.md) |
 
-When the Git guide is published, inspect actual paths and locale selectors before adding links. Update EN/PT-BR/ES together in a focused PR in each repository, point each source to the matching language, verify destinations and reciprocal links, run CI and request review. Keep the Python lesson self-contained. Record commit/tag evidence of the published targets. For Sprint 08, consider optional related-guide metadata only after the independent schemas are available; do not change the existing schema or runtime contract prematurely.
+Verify release destinations, language parity and canonical integrity before each update. For the future web consumer, use approved content SHAs and independent contracts, not these presentation links.

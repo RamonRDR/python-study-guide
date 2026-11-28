@@ -1,20 +1,25 @@
 # Registro de integración de guías relacionadas
 
-[🇺🇸 English](related-guides.md) · [🇧🇷 Português](related-guides.pt-BR.md) · [🇪🇸 Español](related-guides.es.md)
+[English](related-guides.md) · [Português](related-guides.pt-BR.md) · [Español](related-guides.es.md)
 
-Estado: planificado, no publicado. El mantenedor aprobó guías independientes y recíprocas. Python Study Guide es responsable de la incorporación y ejemplos de flujo específicos de Python; el futuro Git Study Guide es responsable de profundizar Git independiente del lenguaje, GitHub/GitLab y CI/CD. No se exige guía externa para completar Python. El slug propuesto es `git-study-guide`; no publiques URL hasta que existan el repositorio y la lección de destino.
+Git Study Guide v1.0.0 publicado. Las referencias opcionales conectan temas publicados de Python v2.0.0 con contenido publicado de Git; ambas guías siguen siendo independientes. El mapa es accesible desde el README actual y no altera lecciones congeladas, manifiestos ni etiquetas. La documentación recíproca en Git se tratará en otro PR, aún no confirmado.
 
-| Origen en Python | Tema futuro en Git | Estado |
+| Tema | Origen Python (v2.0.0) | Complemento Git (v1.0.0) |
 | --- | --- | --- |
-| `docs/localized/README.es.md` | Presentación de la guía | Publicación pendiente |
-| `getting-started/README.es.md` | Instalación Git y flujo básico | Publicación pendiente |
-| `getting-started/04-virtual-environments/README.es.md` | Exclusiones y entornos generados | Publicación pendiente |
-| `getting-started/05-packages-and-dependencies/README.es.md` | Archivos de dependencias y reproducción | Publicación pendiente |
-| `getting-started/06-git-and-version-control/README.es.md` | Fundamentos Git, remotos y recuperación segura | Publicación pendiente |
-| `manual-programming-practices/04-professional-workflow/README.es.md` | Flujo profesional rama/PR/prueba/revisión | Publicación pendiente |
-| `docs/localized/CONTRIBUTING.es.md` | Flujo de contribución | Publicación pendiente |
-| `docs/ai-assisted-development/README.es.md` | Revisión asistida por IA y CI | Publicación pendiente |
-| `docs/roadmap.es.md` | Roadmap entre guías | Publicación pendiente |
-| Contrato futuro del consumidor | Manifiesto independiente y navegación entre guías | Publicación pendiente |
+| Instalar Git | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/getting-started/01-install-git/README.es.md) |
+| Ignorar entornos generados | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/04-virtual-environments/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/05-ignore-and-review/README.es.md) |
+| Versionar declaraciones de dependencias | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/05-packages-and-dependencies/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/02-status-add-commit/README.es.md) |
+| Fundamentos del control de versiones | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/06-git-and-version-control/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/fundamentals/01-version-control/README.es.md) |
+| Repositorios remotos | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/06-git-and-version-control/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/remote-repositories/01-remote-concepts/README.es.md) |
+| Recuperación segura | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/06-git-and-version-control/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/history-and-recovery/01-recovery-safety/README.es.md) |
+| Flujo con ramas | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/04-professional-workflow/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/01-feature-branch-workflow/README.es.md) |
+| Desarrollo guiado por especificaciones | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/02-specification-driven-development/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/09-spec-driven-development/README.es.md) |
+| Desarrollo guiado por pruebas | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/03-test-driven-development/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/10-test-driven-development/README.es.md) |
+| Controles de calidad automatizados | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/04-professional-workflow/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/03-github-actions/README.es.md) |
+| Contribución y revisión | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/localized/CONTRIBUTING.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/github/04-pull-requests-and-review/README.es.md) |
+| Revisión asistida por IA | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/ai-assisted-development/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/11-ai-assisted-development/README.es.md) |
+| Ruta curricular | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/roadmap.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/roadmap.es.md) |
+| Contratos de integración independientes | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.es.md) |
+| Presentación de la guía | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/localized/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/localized/README.es.md) |
 
-Cuando se publique la guía Git, comprueba rutas reales y selectores de idioma antes de insertar enlaces. Actualiza EN/PT-BR/ES juntos en PR dedicado en cada repositorio, apunta cada origen al idioma correspondiente, valida destinos y reciprocidad, ejecuta CI y solicita revisión. Mantén autosuficiente la lección Python. Registra evidencia de commit/tag de destinos publicados. En Sprint 08 considera metadatos opcionales de guías relacionadas solo cuando existan los esquemas independientes; no cambies prematuramente el esquema ni el contrato de runtime actual.
+Verifica los destinos de las releases, la paridad de idiomas y la integridad canónica antes de cada actualización. Para el futuro consumidor web, usa los SHA canónicos aprobados y contratos independientes, no estos enlaces de presentación.

@@ -20,6 +20,7 @@
   <a href="https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/localized/README.es.md"><img src="../assets/learning-hub/study-git-es.svg" alt="Estudia Git" width="207" height="34" /></a>
   <br/><sub>Guía actual: Python</sub>
 </p>
+<p align="center"><a href="../specs/learning-hub-foundation/related-guides.es.md">Temas de estudio relacionados: Python y Git</a></p>
 <!-- learning-hub:end -->
 
 <p align="center"><sub>Creado y mantenido por Ramon Rodriguez</sub></p>
