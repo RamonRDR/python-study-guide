@@ -15,6 +15,7 @@
 
 <!-- learning-hub:start -->
 <p align="center"><strong>Ramon Rodriguez Learning Hub</strong><br/><sub>Explore. Aprenda. Construa.</sub></p>
+<p align="center"><a href="https://github.com/RamonRDR/learning-hub/blob/main/docs/localized/README.pt-BR.md"><img src="../assets/learning-hub/badge-pt-br.svg" alt="Explore o Learning Hub" width="207" height="34" /></a></p>
 <p align="center">
   <a href="README.pt-BR.md" title="Guia atual"><img src="../assets/learning-hub/study-python-pt-br.svg" alt="Estude Python (Guia atual)" width="207" height="34" /></a>
   <a href="https://github.com/RamonRDR/git-study-guide/blob/main/docs/localized/README.pt-BR.md"><img src="../assets/learning-hub/study-git-pt-br.svg" alt="Estude Git" width="207" height="34" /></a>
