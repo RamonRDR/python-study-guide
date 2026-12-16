@@ -22,4 +22,17 @@ Git Study Guide v1.0.0 publicado. Las referencias opcionales conectan temas publ
 | Contratos de integración independientes | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.es.md) |
 | Presentación de la guía | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/localized/README.es.md) | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/localized/README.es.md) |
 
+SQL Study Guide v1.0.0 publicado. Las referencias opcionales conectan temas publicados de Python v2.0.0 con contenido publicado de SQL; todas las guías siguen siendo independientes y nada aquí altera lecciones congeladas, manifiestos ni etiquetas.
+
+| Tema | Origen Python (v2.0.0) | Complemento SQL (v1.0.0) |
+| --- | --- | --- |
+| Bases de datos relacionales y SQL | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/18-relational-databases-and-sql/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m00/relational-overview/README.es.md) |
+| SQLite desde Python | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/18-relational-databases-and-sql/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m10/python-sqlite3/README.es.md) |
+| Transacciones | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/20-transactions-indexes-and-sql-safety/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m07/transactions/README.es.md) |
+| Índices | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/20-transactions-indexes-and-sql-safety/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m09/btree-indexes/README.es.md) |
+| Consultas parametrizadas e inyección SQL | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/20-transactions-indexes-and-sql-safety/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m10/parameterized-queries/README.es.md) |
+| Limpiar y validar datos tabulares | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/04-csv/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/projects/data-cleanup-validation/README.es.md) |
+| Resumir datos por grupo | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/practical-projects/04-csv-analyzer/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m03/group-by/README.es.md) |
+| Contratos de integración independientes | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
+
 Verifica los destinos de las releases, la paridad de idiomas y la integridad canónica antes de cada actualización. Para el futuro consumidor web, usa los SHA canónicos aprobados y contratos independientes, no estos enlaces de presentación.
