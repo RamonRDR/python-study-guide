@@ -35,4 +35,17 @@ SQL Study Guide v1.0.0 publicado. Las referencias opcionales conectan temas publ
 | Resumir datos por grupo | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/practical-projects/04-csv-analyzer/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m03/group-by/README.es.md) |
 | Contratos de integración independientes | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
 
+Terminal & CLI Study Guide v1.0.0 publicado. Las referencias opcionales conectan temas publicados de Python v2.0.0 con contenido publicado de Terminal; todas las guías siguen siendo independientes y nada aquí altera lecciones congeladas, manifiestos ni etiquetas.
+
+| Tema | Origen Python (v2.0.0) | Complemento Terminal (v1.0.0) |
+| --- | --- | --- |
+| Ejecutar programas desde la terminal | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/03-run-your-first-program/README.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m06/runtime-cli/README.es.md) |
+| Terminal integrada en el editor | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/02-configure-vscode/README.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m06/editor-terminal/README.es.md) |
+| Entornos virtuales y PATH | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/04-virtual-environments/README.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m03/path-variable/README.es.md) |
+| Rutas del sistema de archivos | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/01-pathlib/README.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m01/paths/README.es.md) |
+| Copiar y mover archivos | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/09-os-shutil/README.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m01/copy-move/README.es.md) |
+| Datos estructurados | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/03-json/README.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m06/structured-data/README.es.md) |
+| Logging | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/05-logging/README.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m05/logging/README.es.md) |
+| Contratos de integración independientes | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
+
 Verifica los destinos de las releases, la paridad de idiomas y la integridad canónica antes de cada actualización. Para el futuro consumidor web, usa los SHA canónicos aprobados y contratos independientes, no estos enlaces de presentación.
