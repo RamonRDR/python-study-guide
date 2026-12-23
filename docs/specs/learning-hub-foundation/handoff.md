@@ -6,7 +6,7 @@ Status: 09B in review; implementation reference, not final AC-09 approval or pro
 
 ## 1. Source and immutable revision
 
-Repository: [RamonRDR/python-study-guide](https://github.com/RamonRDR/python-study-guide), public and MIT licensed. Retain attribution and license. Content candidate (full immutable Git SHA): `03e91ff9952f2b02293f16a11260d166eb00ea8a`, tree `f1cbf0689a8bf1f26539ed1b330b5c51ce7ce4e6`. This is the 09A squash, not the 09B documentation commit, a branch name or a release tag. No tag/release was created. The handoff itself is reviewed in a later commit; do not attempt to place its own SHA inside itself. The approved consumer pin may be selected only after successful validation and maintainer approval.
+Repository: [RamonRDR/python-study-guide](https://github.com/RamonRDR/python-study-guide), public and MIT licensed. Retain attribution and license. Content candidate (full immutable Git SHA): `7d84b3a3d171cb89df7c00ea52b0ec5d91626ede`, tree `f1cbf0689a8bf1f26539ed1b330b5c51ce7ce4e6`. This is the 09A squash, not the 09B documentation commit, a branch name or a release tag. No tag/release was created. The handoff itself is reviewed in a later commit; do not attempt to place its own SHA inside itself. The approved consumer pin may be selected only after successful validation and maintainer approval.
 
 [PR #113](https://github.com/RamonRDR/python-study-guide/pull/113) · [CI #46059023528](https://github.com/RamonRDR/python-study-guide/actions/runs/46059023528) · [Codex](https://github.com/RamonRDR/python-study-guide/pull/113#issuecomment-7226444778) · [Final Pre-Merge Audit](https://github.com/RamonRDR/python-study-guide/pull/113#issuecomment-7226469107) · [09A closure](https://github.com/RamonRDR/python-study-guide/pull/113#issuecomment-7226902203)
 
@@ -55,7 +55,7 @@ Use a trusted Git object database (full history, no replacement objects), indepe
 ```json
 {
   "lock_version": "1.0.0",
-  "revision": "03e91ff9952f2b02293f16a11260d166eb00ea8a",
+  "revision": "7d84b3a3d171cb89df7c00ea52b0ec5d91626ede",
   "versions": {
     "manifest": "1.0.0",
     "quizzes": "1.0.0",

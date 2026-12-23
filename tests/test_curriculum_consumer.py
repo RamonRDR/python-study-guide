@@ -16,7 +16,7 @@ from curriculum_consumer import (
 from curriculum_manifest import read_json
 
 LOCK = ROOT / "tests/fixtures/learning-hub/consumer-lock.json"
-PENDING = "fd598868c99ae1e7217cbe3b7ab5af5cfb393132"
+PENDING = "3d6fcc232b89660c2db746b20a24989edf252458"
 
 
 def git(repo, *args):

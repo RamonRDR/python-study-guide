@@ -6,7 +6,7 @@ Estado: 09B en revisión; referencia de implementación, no aprobación final de
 
 ## 1. Fuente y revisión inmutable
 
-Repositorio: [RamonRDR/python-study-guide](https://github.com/RamonRDR/python-study-guide), público con licencia MIT. Conservar autoría y licencia. Candidato de contenido (SHA Git completo e inmutable): `03e91ff9952f2b02293f16a11260d166eb00ea8a`, árbol `f1cbf0689a8bf1f26539ed1b330b5c51ce7ce4e6`. Es el squash de 09A, no el commit documental de 09B, nombre de rama ni etiqueta. No se creó tag/release. El handoff se revisa en un commit posterior; no insertar su propio SHA en sí mismo. Seleccionar pin de consumo aprobado solo tras validación y aprobación del mantenedor.
+Repositorio: [RamonRDR/python-study-guide](https://github.com/RamonRDR/python-study-guide), público con licencia MIT. Conservar autoría y licencia. Candidato de contenido (SHA Git completo e inmutable): `7d84b3a3d171cb89df7c00ea52b0ec5d91626ede`, árbol `f1cbf0689a8bf1f26539ed1b330b5c51ce7ce4e6`. Es el squash de 09A, no el commit documental de 09B, nombre de rama ni etiqueta. No se creó tag/release. El handoff se revisa en un commit posterior; no insertar su propio SHA en sí mismo. Seleccionar pin de consumo aprobado solo tras validación y aprobación del mantenedor.
 
 [PR #113](https://github.com/RamonRDR/python-study-guide/pull/113) · [CI #46059023528](https://github.com/RamonRDR/python-study-guide/actions/runs/46059023528) · [Codex](https://github.com/RamonRDR/python-study-guide/pull/113#issuecomment-7226444778) · [Final Pre-Merge Audit](https://github.com/RamonRDR/python-study-guide/pull/113#issuecomment-7226469107) · [09A closure](https://github.com/RamonRDR/python-study-guide/pull/113#issuecomment-7226902203)
 
@@ -55,7 +55,7 @@ Usar base de objetos Git confiable (historial completo, sin objetos de reemplazo
 ```json
 {
   "lock_version": "1.0.0",
-  "revision": "03e91ff9952f2b02293f16a11260d166eb00ea8a",
+  "revision": "7d84b3a3d171cb89df7c00ea52b0ec5d91626ede",
   "versions": {
     "manifest": "1.0.0",
     "quizzes": "1.0.0",

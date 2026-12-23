@@ -17,7 +17,7 @@ python scripts/validate_curriculum.py --inventory
 
 ## Fixture de consumidor fijada (Sprint 08D)
 
-El [lock del consumidor](../tests/fixtures/learning-hub/consumer-lock.json) externo, solo para pruebas, fija el commit revisado de 08C `ffb53c7b64a602f09f9943489ec7741d72843831` y versiones exactas admitidas. No es release de producción ni autorreferencia en manifiesto. En checkout Git con ese commit disponible, ejecuta:
+El [lock del consumidor](../tests/fixtures/learning-hub/consumer-lock.json) externo, solo para pruebas, fija el commit revisado de 08C `ae0979121331ff1264c9072947edb2ef296e0341` y versiones exactas admitidas. No es release de producción ni autorreferencia en manifiesto. En checkout Git con ese commit disponible, ejecuta:
 
 ```bash
 python scripts/curriculum_consumer.py
