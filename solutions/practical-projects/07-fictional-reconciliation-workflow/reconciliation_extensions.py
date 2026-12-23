@@ -54,7 +54,8 @@ class ReviewPolicy:
         if item.status is ReconciliationStatus.MATCHED:
             return False
         if item.status is ReconciliationStatus.AMOUNT_MISMATCH:
-            return abs(item.difference) > self.tolerance
+            # abs() would round to the 28 digits of the default context.
+            return item.difference.copy_abs() > self.tolerance
         return not (item.status is ReconciliationStatus.RIGHT_ONLY and self.ignore_right_only)
 
 
@@ -98,6 +99,8 @@ ledger = "reference_id,period,amount\nA-1,2026-01,10.05\nA-1,2026-02,20.06\nC-3,
 report = reconcile(read_records(bank), read_records(ledger), left_name="Bank", right_name="Ledger")
 policy = ReviewPolicy(tolerance=Decimal("0.05"), ignore_right_only=True)
 print("All items:", len(report.items))
+large = reconcile([record("BIG", "1" + "0" * 30 + ".01")], [record("BIG", "0.00")])
+print("Large difference:", len(unresolved(large, ReviewPolicy(Decimal("1" + "0" * 30)))))
 print("To review:", [item.reference_id for item in unresolved(report, policy)])
 print(render_markdown(report, unresolved(report, policy)), end="")
 

@@ -69,7 +69,8 @@ class ReviewPolicy:
         if item.status is ReconciliationStatus.MATCHED:
             return False
         if item.status is ReconciliationStatus.AMOUNT_MISMATCH:
-            return abs(item.difference) > self.tolerance
+            # abs() would round to the 28 digits of the default context.
+            return item.difference.copy_abs() > self.tolerance
         return not (item.status is ReconciliationStatus.RIGHT_ONLY and self.ignore_right_only)
 
 
@@ -113,6 +114,8 @@ ledger = "reference_id,period,amount\nA-1,2026-01,10.05\nA-1,2026-02,20.06\nC-3,
 report = reconcile(read_records(bank), read_records(ledger), left_name="Bank", right_name="Ledger")
 policy = ReviewPolicy(tolerance=Decimal("0.05"), ignore_right_only=True)
 print("All items:", len(report.items))
+large = reconcile([record("BIG", "1" + "0" * 30 + ".01")], [record("BIG", "0.00")])
+print("Large difference:", len(unresolved(large, ReviewPolicy(Decimal("1" + "0" * 30)))))
 print("To review:", [item.reference_id for item in unresolved(report, policy)])
 print(render_markdown(report, unresolved(report, policy)), end="")
 
@@ -129,6 +132,7 @@ REF-005: amount_mismatch -15.50
 Mismatches: 2
 Total absolute difference: 20.50
 All items: 4
+Large difference: 1
 To review: ['A-1|2026-02', 'B-2|2026-01']
 | Key | Status | Bank | Ledger | Difference |
 | --- | --- | ---: | ---: | ---: |
@@ -147,7 +151,7 @@ Rejected: record 1: invalid amount
 
 ## Desafios de extensão
 
-- **1. Tolerância:** uma diferença de 0.05 é aceita e 0.06 não. As duas linhas de `A-1` testam exatamente esse limite.
+- **1. Tolerância:** uma diferença de 0.05 é aceita e 0.06 não. As duas linhas de `A-1` testam exatamente esse limite. O projeto aceita valores de 100 dígitos, então a comparação usa `copy_abs()`, que nunca arredonda.
 - **2. CSV:** a leitura termina antes da conciliação. Uma linha inválida para tudo, porque uma comparação incompleta pareceria correta.
 - **3. Chave composta:** a referência e o período formam um texto com `|`, que é proibido dentro de cada parte, então dois pares diferentes nunca dão a mesma chave. Um projeto maior usaria uma pequena `dataclass` como chave.
 - **4. Markdown:** a função recebe um relatório pronto, e `reconcile()` não mudou. A barra vertical é escapada, porque separa colunas.

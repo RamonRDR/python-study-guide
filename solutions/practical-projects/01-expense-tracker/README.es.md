@@ -112,11 +112,11 @@ def compare_with_budgets(
     tracker: ExpenseTracker, year: int, month: int, budgets: Mapping[str, Decimal | str]
 ) -> list[BudgetStatus]:
     """Compare each monthly budget with the expenses of that month only."""
+    month_expenses = ExpenseTracker(in_month(tracker.expenses, year, month))
     result = []
     for category, value in budgets.items():
         budget = parse_amount(value)
-        expenses = in_month(tracker.filter_by_category(category), year, month)
-        spent = sum((expense.amount for expense in expenses), Decimal("0.00"))
+        spent = month_expenses.total(category)
         percentage = (spent / budget * 100).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
         result.append(BudgetStatus(category, budget, spent, budget - spent, percentage))
     return result
@@ -286,6 +286,6 @@ Format: #,##0.00
 
 - **Fechas:** los dos límites pertenecen al período. Una fecha y un mes usan la misma función, así que la regla existe en un solo lugar.
 - **Edición:** un identificador desconocido es un error, y un cambio inválido conserva el gasto antiguo. El archivo guarda los identificadores y `next_id`: sin él, un número borrado podría volver con otro gasto después de recargar.
-- **Presupuestos:** el presupuesto es mensual, así que solo cuentan los gastos de ese mes. El importe restante puede ser negativo y el porcentaje puede superar 100. Ocultarlo ocultaría justo lo que la persona necesita saber.
+- **Presupuestos:** el presupuesto es mensual, así que solo cuentan los gastos de ese mes. El importe restante puede ser negativo y el porcentaje puede superar 100. Ocultarlo ocultaría justo lo que la persona necesita saber. La resta, el porcentaje y el total de pandas usan los 28 dígitos del contexto predeterminado de `Decimal`, suficientes para gastos personales.
 - **pandas:** el importe entra como texto y se convierte en `Decimal`. `keep_default_na=False` mantiene como texto una categoría llamada `N/A`; sin él, pandas quitaría ese gasto de los totales. La comparación final demuestra que el informe y el control de gastos coinciden.
 - **Excel:** el libro es una vista de los datos. El programa lo abre de nuevo y lee el último valor de cada hoja, que Excel guarda como número binario. openpyxl escribiría como fórmula una descripción que empieza con `=`, así que el código la marca como texto.

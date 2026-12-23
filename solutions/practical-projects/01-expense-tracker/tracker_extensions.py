@@ -97,11 +97,11 @@ def compare_with_budgets(
     tracker: ExpenseTracker, year: int, month: int, budgets: Mapping[str, Decimal | str]
 ) -> list[BudgetStatus]:
     """Compare each monthly budget with the expenses of that month only."""
+    month_expenses = ExpenseTracker(in_month(tracker.expenses, year, month))
     result = []
     for category, value in budgets.items():
         budget = parse_amount(value)
-        expenses = in_month(tracker.filter_by_category(category), year, month)
-        spent = sum((expense.amount for expense in expenses), Decimal("0.00"))
+        spent = month_expenses.total(category)
         percentage = (spent / budget * 100).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
         result.append(BudgetStatus(category, budget, spent, budget - spent, percentage))
     return result

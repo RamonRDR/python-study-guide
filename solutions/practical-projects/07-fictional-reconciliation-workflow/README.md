@@ -69,7 +69,8 @@ class ReviewPolicy:
         if item.status is ReconciliationStatus.MATCHED:
             return False
         if item.status is ReconciliationStatus.AMOUNT_MISMATCH:
-            return abs(item.difference) > self.tolerance
+            # abs() would round to the 28 digits of the default context.
+            return item.difference.copy_abs() > self.tolerance
         return not (item.status is ReconciliationStatus.RIGHT_ONLY and self.ignore_right_only)
 
 
@@ -113,6 +114,8 @@ ledger = "reference_id,period,amount\nA-1,2026-01,10.05\nA-1,2026-02,20.06\nC-3,
 report = reconcile(read_records(bank), read_records(ledger), left_name="Bank", right_name="Ledger")
 policy = ReviewPolicy(tolerance=Decimal("0.05"), ignore_right_only=True)
 print("All items:", len(report.items))
+large = reconcile([record("BIG", "1" + "0" * 30 + ".01")], [record("BIG", "0.00")])
+print("Large difference:", len(unresolved(large, ReviewPolicy(Decimal("1" + "0" * 30)))))
 print("To review:", [item.reference_id for item in unresolved(report, policy)])
 print(render_markdown(report, unresolved(report, policy)), end="")
 
@@ -129,6 +132,7 @@ REF-005: amount_mismatch -15.50
 Mismatches: 2
 Total absolute difference: 20.50
 All items: 4
+Large difference: 1
 To review: ['A-1|2026-02', 'B-2|2026-01']
 | Key | Status | Bank | Ledger | Difference |
 | --- | --- | ---: | ---: | ---: |
@@ -147,7 +151,7 @@ Rejected: record 1: invalid amount
 
 ## Extension challenges
 
-- **1. Tolerance:** a difference of 0.05 is accepted and 0.06 is not. The two lines of `A-1` test exactly this limit.
+- **1. Tolerance:** a difference of 0.05 is accepted and 0.06 is not. The two lines of `A-1` test exactly this limit. The project accepts amounts of 100 digits, so the comparison uses `copy_abs()`, which never rounds.
 - **2. CSV:** the reading finishes before the reconciliation. One invalid line stops everything, because an incomplete comparison would look correct.
 - **3. Composite key:** the reference and the period form one text with `|`, which is forbidden inside each part, so two different pairs never give the same key. A larger project would use a small `dataclass` as the key.
 - **4. Markdown:** the function receives a finished report, and `reconcile()` did not change. The bar is escaped, because it separates columns.

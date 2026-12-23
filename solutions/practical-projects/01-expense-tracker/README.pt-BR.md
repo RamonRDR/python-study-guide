@@ -112,11 +112,11 @@ def compare_with_budgets(
     tracker: ExpenseTracker, year: int, month: int, budgets: Mapping[str, Decimal | str]
 ) -> list[BudgetStatus]:
     """Compare each monthly budget with the expenses of that month only."""
+    month_expenses = ExpenseTracker(in_month(tracker.expenses, year, month))
     result = []
     for category, value in budgets.items():
         budget = parse_amount(value)
-        expenses = in_month(tracker.filter_by_category(category), year, month)
-        spent = sum((expense.amount for expense in expenses), Decimal("0.00"))
+        spent = month_expenses.total(category)
         percentage = (spent / budget * 100).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
         result.append(BudgetStatus(category, budget, spent, budget - spent, percentage))
     return result
@@ -286,6 +286,6 @@ Format: #,##0.00
 
 - **Datas:** os dois limites pertencem ao período. Uma data e um mês usam a mesma função, então a regra existe em um só lugar.
 - **Edição:** um identificador desconhecido é um erro, e uma mudança inválida mantém a despesa antiga. O arquivo guarda os identificadores e `next_id`: sem ele, um número apagado poderia voltar com outra despesa depois de recarregar.
-- **Orçamentos:** o orçamento é mensal, então só contam as despesas daquele mês. O valor restante pode ser negativo e a porcentagem pode passar de 100. Esconder isso esconderia justamente o que a pessoa precisa saber.
+- **Orçamentos:** o orçamento é mensal, então só contam as despesas daquele mês. O valor restante pode ser negativo e a porcentagem pode passar de 100. Esconder isso esconderia justamente o que a pessoa precisa saber. A subtração, a porcentagem e o total do pandas usam os 28 dígitos do contexto padrão de `Decimal`, suficientes para despesas pessoais.
 - **pandas:** o valor entra como texto e vira `Decimal`. `keep_default_na=False` mantém como texto uma categoria chamada `N/A`; sem ele, o pandas tiraria essa despesa dos totais. A comparação final prova que o relatório e o controle de despesas concordam.
 - **Excel:** a planilha é uma visão dos dados. O programa a abre de novo e lê o último valor de cada aba, que o Excel guarda como número binário. O openpyxl gravaria uma descrição que começa com `=` como fórmula, então o código a marca como texto.

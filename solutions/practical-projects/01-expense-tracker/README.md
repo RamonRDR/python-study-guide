@@ -112,11 +112,11 @@ def compare_with_budgets(
     tracker: ExpenseTracker, year: int, month: int, budgets: Mapping[str, Decimal | str]
 ) -> list[BudgetStatus]:
     """Compare each monthly budget with the expenses of that month only."""
+    month_expenses = ExpenseTracker(in_month(tracker.expenses, year, month))
     result = []
     for category, value in budgets.items():
         budget = parse_amount(value)
-        expenses = in_month(tracker.filter_by_category(category), year, month)
-        spent = sum((expense.amount for expense in expenses), Decimal("0.00"))
+        spent = month_expenses.total(category)
         percentage = (spent / budget * 100).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
         result.append(BudgetStatus(category, budget, spent, budget - spent, percentage))
     return result
@@ -286,6 +286,6 @@ Format: #,##0.00
 
 - **Dates:** the two limits belong to the period. One date and one month use the same function, so the rule exists in one place.
 - **Editing:** an unknown identifier is an error, and an invalid change leaves the old expense. The file keeps the identifiers and `next_id`: without it, a deleted number could return with another expense after a reload.
-- **Budgets:** the budget is monthly, so only the expenses of that month count. The remaining amount can be negative and the percentage can pass 100. Hiding this would hide exactly what the person needs to know.
+- **Budgets:** the budget is monthly, so only the expenses of that month count. The remaining amount can be negative and the percentage can pass 100. Hiding this would hide exactly what the person needs to know. The subtraction, the percentage and the pandas total use the 28 digits of the default `Decimal` context, enough for personal expenses.
 - **pandas:** the amount enters as text and becomes `Decimal`. `keep_default_na=False` keeps a category named `N/A` as text; without it, pandas would drop that expense from the totals. The final comparison proves that the report and the tracker agree.
 - **Excel:** the workbook is a view of the data. The program opens it again and reads the last value of each sheet, which Excel stores as a binary number. openpyxl would write a description that starts with `=` as a formula, so the code marks it as text.
