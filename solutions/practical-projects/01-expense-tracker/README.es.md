@@ -109,11 +109,14 @@ class BudgetStatus:
 
 
 def compare_with_budgets(
-    tracker: ExpenseTracker, budgets: Mapping[str, Decimal | str]
+    tracker: ExpenseTracker, year: int, month: int, budgets: Mapping[str, Decimal | str]
 ) -> list[BudgetStatus]:
+    """Compare each monthly budget with the expenses of that month only."""
     result = []
     for category, value in budgets.items():
-        budget, spent = parse_amount(value), tracker.total(category)
+        budget = parse_amount(value)
+        expenses = in_month(tracker.filter_by_category(category), year, month)
+        spent = sum((expense.amount for expense in expenses), Decimal("0.00"))
         percentage = (spent / budget * 100).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
         result.append(BudgetStatus(category, budget, spent, budget - spent, percentage))
     return result
@@ -154,7 +157,10 @@ restored = EditableTracker.from_json(editable.to_json())
 print("Same after a reload:", restored.expenses == editable.expenses)
 print("Next identifier:", restored.add(tracker.expenses[0]))
 
-for status in compare_with_budgets(tracker, {"Study": "100.00", "Transport": "40.00"}):
+budgets = {"Study": "100.00", "Transport": "40.00"}
+january = [status.spent for status in compare_with_budgets(tracker, 2026, 1, budgets)]
+print("Spent in January:", *january)
+for status in compare_with_budgets(tracker, 2026, 2, budgets):
     print(
         f"{status.category}: budget {status.budget}, spent {status.spent}, "
         f"remaining {status.remaining}, used {status.percentage_used}%"
@@ -173,7 +179,8 @@ Not found: expense 4 does not exist
 Rejected: amount must be greater than zero | still 25.00
 Same after a reload: True
 Next identifier: 5
-Study: budget 100.00, spent 80.00, remaining 20.00, used 80.0%
+Spent in January: 20.00 0.00
+Study: budget 100.00, spent 60.00, remaining 40.00, used 60.0%
 Transport: budget 40.00, spent 45.00, remaining -5.00, used 112.5%
 ```
 
@@ -279,6 +286,6 @@ Format: #,##0.00
 
 - **Fechas:** los dos límites pertenecen al período. Una fecha y un mes usan la misma función, así que la regla existe en un solo lugar.
 - **Edición:** un identificador desconocido es un error, y un cambio inválido conserva el gasto antiguo. El archivo guarda los identificadores y `next_id`: sin él, un número borrado podría volver con otro gasto después de recargar.
-- **Presupuestos:** el importe restante puede ser negativo y el porcentaje puede superar 100. Ocultarlo ocultaría justo lo que la persona necesita saber.
+- **Presupuestos:** el presupuesto es mensual, así que solo cuentan los gastos de ese mes. El importe restante puede ser negativo y el porcentaje puede superar 100. Ocultarlo ocultaría justo lo que la persona necesita saber.
 - **pandas:** el importe entra como texto y se convierte en `Decimal`. `keep_default_na=False` mantiene como texto una categoría llamada `N/A`; sin él, pandas quitaría ese gasto de los totales. La comparación final demuestra que el informe y el control de gastos coinciden.
 - **Excel:** el libro es una vista de los datos. El programa lo abre de nuevo y lee el último valor de cada hoja, que Excel guarda como número binario. openpyxl escribiría como fórmula una descripción que empieza con `=`, así que el código la marca como texto.

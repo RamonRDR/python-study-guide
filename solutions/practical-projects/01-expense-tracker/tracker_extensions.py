@@ -94,11 +94,14 @@ class BudgetStatus:
 
 
 def compare_with_budgets(
-    tracker: ExpenseTracker, budgets: Mapping[str, Decimal | str]
+    tracker: ExpenseTracker, year: int, month: int, budgets: Mapping[str, Decimal | str]
 ) -> list[BudgetStatus]:
+    """Compare each monthly budget with the expenses of that month only."""
     result = []
     for category, value in budgets.items():
-        budget, spent = parse_amount(value), tracker.total(category)
+        budget = parse_amount(value)
+        expenses = in_month(tracker.filter_by_category(category), year, month)
+        spent = sum((expense.amount for expense in expenses), Decimal("0.00"))
         percentage = (spent / budget * 100).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
         result.append(BudgetStatus(category, budget, spent, budget - spent, percentage))
     return result
@@ -139,7 +142,10 @@ restored = EditableTracker.from_json(editable.to_json())
 print("Same after a reload:", restored.expenses == editable.expenses)
 print("Next identifier:", restored.add(tracker.expenses[0]))
 
-for status in compare_with_budgets(tracker, {"Study": "100.00", "Transport": "40.00"}):
+budgets = {"Study": "100.00", "Transport": "40.00"}
+january = [status.spent for status in compare_with_budgets(tracker, 2026, 1, budgets)]
+print("Spent in January:", *january)
+for status in compare_with_budgets(tracker, 2026, 2, budgets):
     print(
         f"{status.category}: budget {status.budget}, spent {status.spent}, "
         f"remaining {status.remaining}, used {status.percentage_used}%"
