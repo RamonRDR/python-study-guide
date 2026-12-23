@@ -225,5 +225,6 @@ All planned Phase 12 content is implemented: 24 lessons, 60 questions (24 junior
 - [Full roadmap](roadmap.en.md)
 - [Project structure](project-structure.en.md)
 - [Complete quiz bank](../quizzes/README.md)
+- [Solutions to the lesson exercises](../solutions/README.md)
 
 As new chapters are published, this page should be updated in the same pull request so the course always has one reliable, one-click navigation path.
