@@ -48,4 +48,30 @@ Published Terminal & CLI Study Guide v1.0.0. The optional references below conne
 | Logging | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/05-logging/README.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m05/logging/README.md) |
 | Independent integration contracts | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.md) |
 
+Published HTTP & API Study Guide v1.0.0. The optional references below connect published Python v2.0.0 topics to published HTTP & API content; all guides remain independently usable and nothing here changes frozen lessons, manifests or tags.
+
+| Topic | Python source (v2.0.0) | HTTP & API complement (v1.0.0) |
+| --- | --- | --- |
+| HTTP, REST and backend fundamentals | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/16-http-rest-and-backend-fundamentals/README.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m04/rest-principles/README.md) |
+| API contracts | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/17-api-contracts-authentication-and-authorization/README.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m07/openapi-reading/README.md) |
+| Authentication and authorization | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/17-api-contracts-authentication-and-authorization/README.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m05/authn-vs-authz/README.md) |
+| HTTP requests from Python | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/external-libraries/03-requests/README.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m07/python-urllib/README.md) |
+| JSON data | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/03-json/README.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m03/json-syntax/README.md) |
+| Timeouts and errors in a client | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/errors-files-and-modules/01-try-except-else-finally/README.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m06/timeouts/README.md) |
+| Logging | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/05-logging/README.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m06/observability/README.md) |
+| Independent integration contracts | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.md) |
+
+Published FastAPI Study Guide v1.0.0. The optional references below connect published Python v2.0.0 topics to published FastAPI content; all guides remain independently usable and nothing here changes frozen lessons, manifests or tags.
+
+| Topic | Python source (v2.0.0) | FastAPI complement (v1.0.0) |
+| --- | --- | --- |
+| Virtual environments | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/04-virtual-environments/README.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m00/python-environment/README.md) |
+| Type hints and data models | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/functions/05-type-hints/README.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m02/pydantic-basics/README.md) |
+| Raising exceptions | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/errors-files-and-modules/02-raise-and-custom-exceptions/README.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m04/http-exception/README.md) |
+| Context managers and cleanup | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/13-context-managers/README.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m03/class-and-yield-dependencies/README.md) |
+| Concurrency | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/14-concurrency-parallelism-and-the-gil/README.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m08/sync-vs-async/README.md) |
+| Authentication and authorization | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/17-api-contracts-authentication-and-authorization/README.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m06/security-fundamentals/README.md) |
+| Tests with pytest | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/external-libraries/04-pytest/README.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m07/test-client/README.md) |
+| Independent integration contracts | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.md) |
+
 Verify release destinations, language parity and canonical integrity before each update. For the future web consumer, use approved content SHAs and independent contracts, not these presentation links.

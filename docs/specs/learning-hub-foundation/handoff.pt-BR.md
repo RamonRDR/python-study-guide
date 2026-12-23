@@ -6,7 +6,7 @@ Status: 09B em revisão; referência de implementação, não aprovação final 
 
 ## 1. Fonte e revisão imutável
 
-Repositório: [RamonRDR/python-study-guide](https://github.com/RamonRDR/python-study-guide), público e com licença MIT. Preservar autoria e licença. Candidato de conteúdo (SHA Git completo e imutável): `03e91ff9952f2b02293f16a11260d166eb00ea8a`, árvore `f1cbf0689a8bf1f26539ed1b330b5c51ce7ce4e6`. É o squash da 09A, não o commit documental da 09B, nome de branch ou tag de release. Nenhuma tag/release criada. O próprio handoff é revisado em commit posterior; não inserir o SHA do próprio commit em si. Selecionar pin de consumo aprovado somente após validação e aprovação do mantenedor.
+Repositório: [RamonRDR/python-study-guide](https://github.com/RamonRDR/python-study-guide), público e com licença MIT. Preservar autoria e licença. Candidato de conteúdo (SHA Git completo e imutável): `7d84b3a3d171cb89df7c00ea52b0ec5d91626ede`, árvore `f1cbf0689a8bf1f26539ed1b330b5c51ce7ce4e6`. É o squash da 09A, não o commit documental da 09B, nome de branch ou tag de release. Nenhuma tag/release criada. O próprio handoff é revisado em commit posterior; não inserir o SHA do próprio commit em si. Selecionar pin de consumo aprovado somente após validação e aprovação do mantenedor.
 
 [PR #113](https://github.com/RamonRDR/python-study-guide/pull/113) · [CI #46059023528](https://github.com/RamonRDR/python-study-guide/actions/runs/46059023528) · [Codex](https://github.com/RamonRDR/python-study-guide/pull/113#issuecomment-7226444778) · [Final Pre-Merge Audit](https://github.com/RamonRDR/python-study-guide/pull/113#issuecomment-7226469107) · [09A closure](https://github.com/RamonRDR/python-study-guide/pull/113#issuecomment-7226902203)
 
@@ -55,7 +55,7 @@ Usar banco de objetos Git confiável (histórico completo, sem objetos substitut
 ```json
 {
   "lock_version": "1.0.0",
-  "revision": "03e91ff9952f2b02293f16a11260d166eb00ea8a",
+  "revision": "7d84b3a3d171cb89df7c00ea52b0ec5d91626ede",
   "versions": {
     "manifest": "1.0.0",
     "quizzes": "1.0.0",

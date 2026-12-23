@@ -16,7 +16,7 @@ from curriculum_consumer import (
 from curriculum_inventory import load_inventory
 from curriculum_manifest import read_json
 
-APPROVED_08D = "b94ced2ce19e3fe8790078d057fc11126c1aacc8"
+APPROVED_08D = "0a7820792fdb09ab42abb5ac69a0b145d0867141"
 MANIFEST = "curriculum/manifest.json"
 
 
@@ -92,7 +92,7 @@ class CurriculumAcceptanceTests(unittest.TestCase):
         # This is the reviewed 09A squash, not the handoff commit or a moving ref.
         fixture = ROOT / "tests/fixtures/learning-hub/handoff-lock.json"
         lock = load_lock(fixture)
-        self.assertEqual(lock["revision"], "03e91ff9952f2b02293f16a11260d166eb00ea8a")
+        self.assertEqual(lock["revision"], "7d84b3a3d171cb89df7c00ea52b0ec5d91626ede")
         self.assertEqual(lock["versions"], load_lock(DEFAULT_LOCK)["versions"])
         external = self.root / "handoff-lock.json"
         write_json(external, lock)

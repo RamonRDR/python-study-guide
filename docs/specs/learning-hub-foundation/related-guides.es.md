@@ -48,4 +48,30 @@ Terminal & CLI Study Guide v1.0.0 publicado. Las referencias opcionales conectan
 | Logging | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/05-logging/README.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m05/logging/README.es.md) |
 | Contratos de integración independientes | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
 
+HTTP & API Study Guide v1.0.0 publicado. Las referencias opcionales conectan temas publicados de Python v2.0.0 con contenido publicado de HTTP & API; todas las guías siguen siendo independientes y nada aquí altera lecciones congeladas, manifiestos ni etiquetas.
+
+| Tema | Origen Python (v2.0.0) | Complemento HTTP & API (v1.0.0) |
+| --- | --- | --- |
+| Fundamentos de HTTP, REST y backend | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/16-http-rest-and-backend-fundamentals/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m04/rest-principles/README.es.md) |
+| Contratos de API | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/17-api-contracts-authentication-and-authorization/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m07/openapi-reading/README.es.md) |
+| Autenticación y autorización | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/17-api-contracts-authentication-and-authorization/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m05/authn-vs-authz/README.es.md) |
+| Solicitudes HTTP con Python | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/external-libraries/03-requests/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m07/python-urllib/README.es.md) |
+| Datos en JSON | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/03-json/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m03/json-syntax/README.es.md) |
+| Timeouts y errores en un cliente | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/errors-files-and-modules/01-try-except-else-finally/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m06/timeouts/README.es.md) |
+| Logging | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/05-logging/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m06/observability/README.es.md) |
+| Contratos de integración independientes | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
+
+FastAPI Study Guide v1.0.0 publicado. Las referencias opcionales conectan temas publicados de Python v2.0.0 con contenido publicado de FastAPI; todas las guías siguen siendo independientes y nada aquí altera lecciones congeladas, manifiestos ni etiquetas.
+
+| Tema | Origen Python (v2.0.0) | Complemento FastAPI (v1.0.0) |
+| --- | --- | --- |
+| Entornos virtuales | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/04-virtual-environments/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m00/python-environment/README.es.md) |
+| Type hints y modelos de datos | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/functions/05-type-hints/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m02/pydantic-basics/README.es.md) |
+| Lanzar excepciones | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/errors-files-and-modules/02-raise-and-custom-exceptions/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m04/http-exception/README.es.md) |
+| Gestores de contexto y limpieza | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/13-context-managers/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m03/class-and-yield-dependencies/README.es.md) |
+| Concurrencia | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/14-concurrency-parallelism-and-the-gil/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m08/sync-vs-async/README.es.md) |
+| Autenticación y autorización | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/17-api-contracts-authentication-and-authorization/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m06/security-fundamentals/README.es.md) |
+| Pruebas con pytest | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/external-libraries/04-pytest/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m07/test-client/README.es.md) |
+| Contratos de integración independientes | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
+
 Verifica los destinos de las releases, la paridad de idiomas y la integridad canónica antes de cada actualización. Para el futuro consumidor web, usa los SHA canónicos aprobados y contratos independientes, no estos enlaces de presentación.

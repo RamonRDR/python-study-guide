@@ -17,7 +17,7 @@ python scripts/validate_curriculum.py --inventory
 
 ## Pinned consumer fixture (Sprint 08D)
 
-The external test-only [consumer lock](../tests/fixtures/learning-hub/consumer-lock.json) pins the reviewed 08C commit `ffb53c7b64a602f09f9943489ec7741d72843831` and exact supported versions. It is not a production release or a self-reference in the manifest. In a Git checkout with that commit available, run:
+The external test-only [consumer lock](../tests/fixtures/learning-hub/consumer-lock.json) pins the reviewed 08C commit `ae0979121331ff1264c9072947edb2ef296e0341` and exact supported versions. It is not a production release or a self-reference in the manifest. In a Git checkout with that commit available, run:
 
 ```bash
 python scripts/curriculum_consumer.py
