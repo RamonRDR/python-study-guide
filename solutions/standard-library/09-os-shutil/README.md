@@ -39,15 +39,27 @@ def read_mode(environment: Mapping[str, str]) -> str:
     return mode
 
 
+def is_skipped(path: Path) -> bool:
+    """The one rule of the backup: the manifest and the copy both use it."""
+    if path.is_dir():
+        return path.name in SKIPPED_FOLDERS
+    return path.name.endswith(".tmp")
+
+
+def skipped_names(folder: str, names: list[str]) -> set[str]:
+    """Answer copytree(), which asks which names of a folder it must ignore."""
+    return {name for name in names if is_skipped(Path(folder) / name)}
+
+
 def build_manifest(source: Path) -> list[tuple[str, int]]:
     """Return the relative path and the size of every file that belongs to the backup."""
     manifest = []
     for folder, folder_names, file_names in os.walk(source, topdown=True):
         # Changing the list in place stops os.walk() from entering these folders.
-        folder_names[:] = sorted(name for name in folder_names if name not in SKIPPED_FOLDERS)
+        folder_names[:] = sorted(name for name in folder_names if not is_skipped(Path(folder) / name))
         for name in sorted(file_names):
             path = Path(folder) / name
-            if path.suffix != ".tmp":
+            if not is_skipped(path):
                 size = os.stat(path, follow_symlinks=False).st_size
                 manifest.append((path.relative_to(source).as_posix(), size))
     return manifest
@@ -64,8 +76,7 @@ def backup_workspace(source: Path, destination: Path, mode: str) -> Summary:
 
     manifest = build_manifest(source)
     if mode == "copy":
-        ignore = shutil.ignore_patterns("*.tmp", *SKIPPED_FOLDERS)
-        shutil.copytree(source, destination, ignore=ignore, symlinks=True)
+        shutil.copytree(source, destination, ignore=skipped_names, symlinks=True)
     copied = len(manifest) if mode == "copy" else 0
     return Summary(mode, destination, copied, manifest)
 
@@ -91,6 +102,8 @@ def main() -> None:
             "src/app.py": b"print(1)",
             "src/__pycache__/app.pyc": b"generated",
             "cache/page.html": b"generated",
+            "docs/cache": b"a file, not a folder",
+            "old.tmp/note.txt": b"kept",
         }
         for name, content in files.items():
             path = source / name
@@ -115,11 +128,15 @@ if __name__ == "__main__":
 ```text
 dry-run: 0 files copied to backup
   notes.txt (5 bytes)
+  docs/cache (20 bytes)
+  old.tmp/note.txt (4 bytes)
   src/app.py (8 bytes)
-copy: 2 files copied to backup
+copy: 4 files copied to backup
   notes.txt (5 bytes)
+  docs/cache (20 bytes)
+  old.tmp/note.txt (4 bytes)
   src/app.py (8 bytes)
-Files in the destination: 2
+Files in the destination: 4
 FileExistsError: destination already exists: backup
 FileNotFoundError: source folder not found: missing
 ValueError: BACKUP_MODE must be one of ['copy', 'dry-run'], not 'delete'
@@ -139,4 +156,4 @@ ValueError: BACKUP_MODE must be one of ['copy', 'dry-run'], not 'delete'
 - The documented choice is that an existing destination is an error. A merge could mix an old backup with a new one.
 - A destination inside the source would be copied into itself, so the function rejects it before writing.
 - The program deletes nothing. Only `TemporaryDirectory` removes the folder that it created.
-- The manifest and `copytree()` use the same rules, and the line `Files in the destination` confirms that the two agree. The `except` names only the expected errors.
+- The manifest and `copytree()` share `is_skipped()`, which treats folders and files separately. `shutil.ignore_patterns()` looks only at the name, so it would also leave out the file `docs/cache` and the folder `old.tmp`. The line `Files in the destination` confirms that the manifest and the copy agree. The `except` names only the expected errors.
