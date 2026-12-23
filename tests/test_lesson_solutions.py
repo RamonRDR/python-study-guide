@@ -39,6 +39,7 @@ COMPLETE_MODULES = (
     "manual-programming-practices",
     "problem-solving-and-live-coding",
     "technical-interview-preparation",
+    "practical-projects",
 )
 # These lessons already show an answer, or link to the solutions of the exercise bank.
 ANSWERED_IN_LESSON = {

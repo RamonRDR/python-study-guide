@@ -225,6 +225,7 @@ Todo el contenido previsto de la Fase 12 está implementado: 24 lecciones, 60 pr
 - [Roadmap completo](roadmap.es.md)
 - [Estructura del proyecto](project-structure.es.md)
 - [Banco completo de cuestionarios](../quizzes/README.es.md)
+- [Respuestas de los cuestionarios](../solutions/quizzes/README.es.md)
 - [Soluciones de los ejercicios de las lecciones](../solutions/README.es.md)
 
 A medida que se publiquen nuevos capítulos, esta página debe actualizarse en el mismo pull request para que el curso siempre tenga una única ruta de navegación fiable y accesible con un clic.

@@ -282,6 +282,8 @@ Siete lecciones de fundamentos y nueve de retos ofrecen 30 ejercicios (12 fácil
 
 [Soluciones de los ejercicios de las lecciones](../../solutions/README.es.md)
 
+[Respuestas de los cuestionarios](../../solutions/quizzes/README.es.md)
+
 ## Identidad visual
 
 El banner de presentación actual combina serpiente azul y amarilla, llaves, libro abierto e identidad del Learning Hub. Se conservan el emblema original y los recursos canónicos.

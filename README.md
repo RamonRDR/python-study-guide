@@ -282,6 +282,8 @@ Seven foundation lessons and nine challenge chapters provide 30 exercises (12 ea
 
 [Lesson exercise solutions](solutions/README.md)
 
+[Quiz answers](solutions/quizzes/README.md)
+
 ## Visual identity
 
 The current presentation banner combines a blue and yellow serpent, code braces, an open book and the Learning Hub identity. The original emblem and canonical assets remain preserved.
