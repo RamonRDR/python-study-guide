@@ -1,0 +1,12 @@
+learner_name = input("What is your name? ")
+study_topic = input("Which Python topic do you want to study? ")
+practice_minutes = input("How many minutes do you plan to practice? ")
+
+print()
+print("LEARNING CHECK-IN")
+print("Name:", learner_name)
+print("Topic:", study_topic)
+print("Minutes:", practice_minutes)
+print("Study", "Understand", "Practice", sep=" -> ")
+print("Starting", end="...")
+print("Ready!")
