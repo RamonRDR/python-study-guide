@@ -4,7 +4,16 @@
 
 This folder has a reference solution for the exercises of the lessons, in three languages. Try the exercise first, and open the solution when you finish or when you are stuck. Each page shows the complete code, its real output and the reasons behind it.
 
-The lessons marked with "answer in the lesson" already show it in the exercise section.
+The lessons marked with "answer in the lesson" already show it, or have a link to it.
+
+## Getting Started
+
+- [Install Python](getting-started/01-install-python/README.md)
+- [Configure VS Code](getting-started/02-configure-vscode/README.md)
+- [Run your first program](getting-started/03-run-your-first-program/README.md)
+- [Virtual Environments](getting-started/04-virtual-environments/README.md)
+- [Packages and Dependency Management](getting-started/05-packages-and-dependencies/README.md)
+- [Git and Version Control Basics](getting-started/06-git-and-version-control/README.md)
 
 ## Fundamentals
 
@@ -62,3 +71,83 @@ The lessons marked with "answer in the lesson" already show it in the exercise s
 - [Task Markers and Technical Follow-up](comments-and-documentation/04-task-markers/README.md)
 - [Comments versus Logging in Python](comments-and-documentation/05-comments-vs-logging/README.md)
 - [PEP 8 and Readability in Python](comments-and-documentation/06-pep8-and-readability/README.md)
+
+## Errors, Files, and Modules
+
+- [Handling Exceptions with try, except, else, and finally](errors-files-and-modules/01-try-except-else-finally/README.md)
+- [Raising and Custom Exceptions](errors-files-and-modules/02-raise-and-custom-exceptions/README.md)
+- [Opening Files Safely with open() and with](errors-files-and-modules/03-open-and-with/README.md)
+- [Working with TXT, CSV, and JSON](errors-files-and-modules/04-txt-csv-and-json/README.md)
+- [Organizing Code with Imports, Modules, and Packages](errors-files-and-modules/05-imports-modules-and-packages/README.md)
+
+## Standard Library
+
+- [Working with Filesystem Paths Using pathlib](standard-library/01-pathlib/README.md)
+- [Working with Dates and Time Calculations Using datetime](standard-library/02-datetime/README.md)
+- [Controlling JSON Serialization and Decoding Contracts](standard-library/03-json/README.md)
+- [Controlling CSV Dialects and Tabular Text Contracts](standard-library/04-csv/README.md)
+- [Engineering Logging Pipelines and Runtime Context Contracts](standard-library/05-logging/README.md)
+- [Specialized Containers and Collection Contracts](standard-library/06-collections/README.md)
+- [Engineering Lazy Iterator Pipelines with itertools](standard-library/07-itertools/README.md)
+- [Engineering Decimal Precision and Rounding Contracts](standard-library/08-decimal/README.md)
+- [Engineering OS and Filesystem Operations with os and shutil](standard-library/09-os-shutil/README.md)
+
+## External Libraries
+
+- [pandas: Working with Tabular Data](external-libraries/01-pandas/README.md)
+- [openpyxl: Automating Excel Workbooks](external-libraries/02-openpyxl/README.md)
+- [requests: Consuming HTTP APIs](external-libraries/03-requests/README.md)
+- [pytest: Engineering Automated Tests](external-libraries/04-pytest/README.md)
+
+## Manual Programming & Engineering Practices
+
+- [Manual Coding and Debugging](manual-programming-practices/01-manual-coding-and-debugging/README.md)
+- [Specification-Driven Development](manual-programming-practices/02-specification-driven-development/README.md)
+- [Test-Driven Development](manual-programming-practices/03-test-driven-development/README.md)
+- [Professional Python Workflow](manual-programming-practices/04-professional-workflow/README.md)
+
+## Problem Solving & Live Coding
+
+- [Problem-Solving Fundamentals](problem-solving-and-live-coding/01-problem-solving-fundamentals/README.md)
+- [Constraints and Edge Cases](problem-solving-and-live-coding/02-constraints-and-edge-cases/README.md)
+- [Algorithmic Complexity](problem-solving-and-live-coding/03-algorithmic-complexity/README.md)
+- [Recursion](problem-solving-and-live-coding/04-recursion/README.md)
+- [Searching Algorithms](problem-solving-and-live-coding/05-searching-algorithms/README.md)
+- [Sorting Algorithms](problem-solving-and-live-coding/06-sorting-algorithms/README.md)
+- [Problem-Solving Patterns](problem-solving-and-live-coding/07-problem-solving-patterns/README.md)
+- [Strings and Numbers Challenges](../problem-solving-and-live-coding/08-strings-and-numbers/README.md) (answer in the lesson)
+- [Collections Challenges](../problem-solving-and-live-coding/09-collections/README.md) (answer in the lesson)
+- [Functions and Recursion Challenges](../problem-solving-and-live-coding/10-functions-and-recursion/README.md) (answer in the lesson)
+- [Searching and Sorting Challenges](../problem-solving-and-live-coding/11-searching-and-sorting/README.md) (answer in the lesson)
+- [Algorithms and Complexity Challenges](../problem-solving-and-live-coding/12-algorithms-and-complexity/README.md) (answer in the lesson)
+- [Debugging Challenges](../problem-solving-and-live-coding/13-debugging-challenges/README.md) (answer in the lesson)
+- [Refactoring Challenges](../problem-solving-and-live-coding/14-refactoring-challenges/README.md) (answer in the lesson)
+- [Mixed Challenges](../problem-solving-and-live-coding/15-mixed-challenges/README.md) (answer in the lesson)
+- [Timed Live Coding](../problem-solving-and-live-coding/16-timed-live-coding/README.md) (answer in the lesson)
+
+## Technical Interview Preparation
+
+- [Understanding Technical Interviews](technical-interview-preparation/01-understanding-technical-interviews/README.md)
+- [Live Coding and Take-Home Assignments](technical-interview-preparation/02-live-coding-and-take-home/README.md)
+- [Python Fundamentals Review](technical-interview-preparation/03-python-fundamentals-review/README.md)
+- [Data Structures and Algorithms Review](../technical-interview-preparation/04-data-structures-and-algorithms-review/README.md) (answer in the lesson)
+- [Classes and Objects](technical-interview-preparation/05-classes-and-objects/README.md)
+- [Attributes, Methods and Object Behavior](technical-interview-preparation/06-attributes-methods-and-object-behavior/README.md)
+- [Inheritance, Polymorphism and Composition](technical-interview-preparation/07-inheritance-polymorphism-and-composition/README.md)
+- [Encapsulation, Abstraction and SOLID](technical-interview-preparation/08-encapsulation-abstraction-and-solid/README.md)
+- [Object Identity, References and Copying](technical-interview-preparation/09-object-identity-references-and-copying/README.md)
+- [Python Memory Management](technical-interview-preparation/10-python-memory-management/README.md)
+- [Iterators, Generators and Comprehensions](technical-interview-preparation/11-iterators-generators-and-comprehensions/README.md)
+- [Closures and Decorators](technical-interview-preparation/12-closures-and-decorators/README.md)
+- [Context Managers](technical-interview-preparation/13-context-managers/README.md)
+- [Concurrency, Parallelism and the GIL](technical-interview-preparation/14-concurrency-parallelism-and-the-gil/README.md)
+- [Exceptions, Testing and Debugging Review](technical-interview-preparation/15-exceptions-testing-and-debugging-review/README.md)
+- [HTTP, REST and Backend Fundamentals](technical-interview-preparation/16-http-rest-and-backend-fundamentals/README.md)
+- [API Contracts, Authentication and Authorization](technical-interview-preparation/17-api-contracts-authentication-and-authorization/README.md)
+- [Relational Databases and SQL](technical-interview-preparation/18-relational-databases-and-sql/README.md)
+- [Joins, Aggregations and Data Relationships](technical-interview-preparation/19-joins-aggregations-and-data-relationships/README.md)
+- [Transactions, Indexes and SQL Safety](technical-interview-preparation/20-transactions-indexes-and-sql-safety/README.md)
+- [Software Engineering and Technical Decisions](technical-interview-preparation/21-software-engineering-and-technical-decisions/README.md)
+- [Technical Interview Question Bank](../technical-interview-preparation/22-technical-interview-question-bank/README.md) (answer in the lesson)
+- [Behavioral and International Interviews](technical-interview-preparation/23-behavioral-and-international-interviews/README.md)
+- [Mock Interviews and Self-Assessment](../technical-interview-preparation/24-mock-interviews-and-self-assessment/README.md) (answer in the lesson)

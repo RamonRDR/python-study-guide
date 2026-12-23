@@ -1,0 +1,1 @@
+"""Fictional study application."""
