@@ -2,9 +2,11 @@
 
 [🇺🇸 English](README.md) · [🇧🇷 Português](README.pt-BR.md) · [🇪🇸 Español](README.es.md)
 
-Esta pasta tem uma solução de referência para os exercícios das aulas, nos três idiomas. Tente o exercício primeiro e abra a solução quando terminar ou quando travar. Cada página mostra o código completo, a saída real e os motivos.
+Esta pasta tem uma solução de referência para os exercícios das aulas e os desafios de extensão dos projetos, nos três idiomas. Tente o exercício primeiro e abra a solução quando terminar ou quando travar. Cada página mostra o código completo, a saída real e os motivos.
 
 As aulas marcadas com "resposta na aula" já a mostram, ou têm um link para ela.
+
+As respostas dos quizzes têm [páginas próprias](quizzes/README.pt-BR.md).
 
 ## Primeiros passos
 
@@ -98,6 +100,17 @@ As aulas marcadas com "resposta na aula" já a mostram, ou têm um link para ela
 - [openpyxl: Automatizando Workbooks do Excel](external-libraries/02-openpyxl/README.pt-BR.md)
 - [requests: Consumindo APIs HTTP](external-libraries/03-requests/README.pt-BR.md)
 - [pytest: Engenharia de Testes Automatizados](external-libraries/04-pytest/README.pt-BR.md)
+
+## Projetos Práticos
+
+- [Controle de Despesas](practical-projects/01-expense-tracker/README.pt-BR.md)
+- [Calculadora de Notas](practical-projects/02-grade-calculator/README.pt-BR.md)
+- [Cadastro de Usuários](practical-projects/03-user-registration/README.pt-BR.md)
+- [Analisador CSV](practical-projects/04-csv-analyzer/README.pt-BR.md)
+- [Gerador de Relatórios](practical-projects/05-report-generator/README.pt-BR.md)
+- [Organizador de Arquivos](practical-projects/06-file-organizer/README.pt-BR.md)
+- [Fluxo Fictício de Conciliação](practical-projects/07-fictional-reconciliation-workflow/README.pt-BR.md)
+- [Fluxo Simulado de Automação](practical-projects/08-simulated-automation-flow/README.pt-BR.md)
 
 ## Prática manual e engenharia de software
 

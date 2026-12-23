@@ -1081,11 +1081,13 @@ python-study-guide/
 │   ├── interview_mocks.py
 │   ├── run_examples.py
 │   ├── validate_assessments.py
-│   └── validate_repository_structure.py
+│   ├── validate_repository_structure.py
+│   └── write_quiz_answers.py
 ├── solutions/
 │   ├── README.md
 │   ├── README.pt-BR.md
 │   ├── README.es.md
+│   ├── quizzes/
 │   └── <module>/<chapter>/
 │       ├── README.md
 │       ├── README.pt-BR.md
@@ -1401,7 +1403,7 @@ python-study-guide/
 - `technical-interview-preparation/`: Todo conteúdo planejado da Fase 12 está implementado: 24 aulas, 60 perguntas (24 Junior, 24 Mid-level, 12 Senior) e três simulados de 30/45/60 minutos. A Sprint 06 foi concluída no [PR #101](https://github.com/RamonRDR/python-study-guide/pull/101) e seu CI pós-merge.
 - `program-flow/`: trilha completa da Fase 4. Os Capítulos 01–08 ensinam condições, comparações, teste de valor de verdade, pertencimento, identidade, lógica booleana, ramificação condicional com `if`, `elif` e `else`, correspondência de padrões estruturais, repetição guiada por iteráveis com `for`, progressões numéricas com `range()`, iteração com posição usando `enumerate()`, iteração paralela com `zip()` incluindo validação explícita de comprimentos iguais com `strict=True`, repetição guiada por estado com `while`, controle deliberado de loops com `break`, `continue` e `else` de loop e como escolher e combinar ferramentas de fluxo do programa de acordo com a intenção, em inglês, português brasileiro e espanhol, com exemplos executáveis determinísticos.
 - `scripts/`: ferramentas de manutenção sem dependências externas, utilizadas localmente e pelo GitHub Actions. As ferramentas de qualidade verificam exemplos aprovados, links internos, paridade das famílias de idiomas, navegação de capítulos e caminhos obrigatórios. O job Windows cobre testes de File Organizer; o job Linux executa a suíte completa de projetos práticos.
-- `solutions/`: soluções de referência dos exercícios das aulas, em três idiomas. Seguem os nomes dos módulos e capítulos e ficam fora das pastas das aulas, porque as aulas publicadas não mudam.
+- `solutions/`: soluções de referência dos exercícios das aulas e dos desafios de extensão dos projetos, e as respostas dos quizzes, em três idiomas. `scripts/write_quiz_answers.py` escreve as páginas dos quizzes a partir do banco. Seguem os nomes dos módulos e capítulos e ficam fora das pastas das aulas, porque as aulas publicadas não mudam.
 - `standard-library/`: trilha completa da Fase 8. Os Capítulos 01–09 cobrem fronteiras de filesystem com `pathlib`, modelagem de data/hora com `datetime`, contratos avançados de `json` e `csv`, `logging`, `collections` especializadas, `itertools`, `decimal` e contratos de `os`/`shutil` para estado do ambiente, travessia, metadados, cópia, movimentação, remoção recursiva, capacidades de plataforma e segurança de archives, em inglês, português do Brasil e espanhol com exemplos executáveis determinísticos.
 - `strings-and-numbers/`: trilha completa da Fase 2. Seus quatro capítulos revisados cobrem criação e indexação de strings, métodos comuns, comportamento de inteiros, ponto flutuante e booleanos, precisão de ponto flutuante e `round()`, `abs()`, `min()`, `max()` e `sum()` em inglês, português brasileiro e espanhol, com exemplos executáveis seguros.
 - `tests/`: testes de regressão das ferramentas de qualidade e, futuramente, do conteúdo educacional.

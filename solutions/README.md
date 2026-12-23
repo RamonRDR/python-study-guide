@@ -2,9 +2,11 @@
 
 [🇺🇸 English](README.md) · [🇧🇷 Português](README.pt-BR.md) · [🇪🇸 Español](README.es.md)
 
-This folder has a reference solution for the exercises of the lessons, in three languages. Try the exercise first, and open the solution when you finish or when you are stuck. Each page shows the complete code, its real output and the reasons behind it.
+This folder has a reference solution for the exercises of the lessons and the extension challenges of the projects, in three languages. Try the exercise first, and open the solution when you finish or when you are stuck. Each page shows the complete code, its real output and the reasons behind it.
 
 The lessons marked with "answer in the lesson" already show it, or have a link to it.
+
+The answers to the quizzes have [their own pages](quizzes/README.md).
 
 ## Getting Started
 
@@ -98,6 +100,17 @@ The lessons marked with "answer in the lesson" already show it, or have a link t
 - [openpyxl: Automating Excel Workbooks](external-libraries/02-openpyxl/README.md)
 - [requests: Consuming HTTP APIs](external-libraries/03-requests/README.md)
 - [pytest: Engineering Automated Tests](external-libraries/04-pytest/README.md)
+
+## Practical Projects
+
+- [Expense Tracker](practical-projects/01-expense-tracker/README.md)
+- [Grade Calculator](practical-projects/02-grade-calculator/README.md)
+- [User Registration](practical-projects/03-user-registration/README.md)
+- [CSV Analyzer](practical-projects/04-csv-analyzer/README.md)
+- [Report Generator](practical-projects/05-report-generator/README.md)
+- [File Organizer](practical-projects/06-file-organizer/README.md)
+- [Fictional Reconciliation Workflow](practical-projects/07-fictional-reconciliation-workflow/README.md)
+- [Simulated Automation Flow](practical-projects/08-simulated-automation-flow/README.md)
 
 ## Manual Programming & Engineering Practices
 

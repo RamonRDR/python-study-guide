@@ -225,6 +225,7 @@ Todo conteúdo planejado da Fase 12 está implementado: 24 aulas, 60 perguntas (
 - [Roadmap completo](roadmap.pt-BR.md)
 - [Estrutura do projeto](project-structure.pt-BR.md)
 - [Banco completo de quizzes](../quizzes/README.pt-BR.md)
+- [Respostas dos quizzes](../solutions/quizzes/README.pt-BR.md)
 - [Soluções dos exercícios das aulas](../solutions/README.pt-BR.md)
 
 À medida que novos capítulos forem publicados, esta página deve ser atualizada no mesmo pull request para que o curso sempre tenha uma única trilha de navegação confiável e acessível em um clique.

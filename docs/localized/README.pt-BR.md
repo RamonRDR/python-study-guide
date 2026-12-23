@@ -282,6 +282,8 @@ Sete aulas de fundamentos e nove aulas de desafios oferecem 30 exercícios (12 f
 
 [Soluções dos exercícios das aulas](../../solutions/README.pt-BR.md)
 
+[Respostas dos quizzes](../../solutions/quizzes/README.pt-BR.md)
+
 ## Identidade visual
 
 O banner de apresentação atual combina serpente azul e amarela, chaves, livro aberto e identidade do Learning Hub. O emblema original e os recursos canônicos permanecem preservados.
