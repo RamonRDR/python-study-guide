@@ -197,7 +197,9 @@ import pandas as pd
 
 def summarize_csv(path: Path) -> pd.DataFrame:
     """Return one row for each month and category, with Decimal totals."""
-    frame = pd.read_csv(path, dtype="str")
+    # Without keep_default_na=False, a category named "N/A" would become a missing
+    # value, and groupby() would drop its expenses without a warning.
+    frame = pd.read_csv(path, dtype="str", keep_default_na=False)
     frame["amount"] = frame["amount"].map(Decimal)
     frame["month"] = frame["spent_on"].str[:7]
     return frame.groupby(["month", "category"], as_index=False)["amount"].sum()
@@ -207,6 +209,9 @@ def append_rows(sheet, headers: list[str], rows: list[tuple], amount_column: int
     sheet.append(headers)
     for row in rows:
         sheet.append(row)
+        for cell in sheet[sheet.max_row]:
+            if cell.data_type == "f":
+                cell.data_type = "s"  # A text that starts with "=" is not a formula here.
         sheet.cell(sheet.max_row, amount_column).number_format = "#,##0.00"
 
 
@@ -236,6 +241,7 @@ tracker = ExpenseTracker()
 tracker.add("2026-01-31", "Notebook", "Study", "20.10")
 tracker.add("2026-02-01", "Bus pass", "Transport", "45.00")
 tracker.add("2026-02-28", "Python book", "Study", "60.20")
+tracker.add("2026-02-28", "=2+2 workshop", "N/A", "12.00")
 
 with tempfile.TemporaryDirectory() as folder:
     summary = summarize_csv(tracker.export_csv(Path(folder) / "expenses.csv"))
@@ -247,6 +253,7 @@ with tempfile.TemporaryDirectory() as folder:
     workbook = load_workbook(path)
     for sheet in workbook:
         print(sheet.title, list(sheet.iter_rows(min_row=2, values_only=True))[-1][-1])
+    print("Description:", workbook["Expenses"]["B5"].value, workbook["Expenses"]["B5"].data_type)
     print("Table:", list(workbook["Expenses"].tables))
     print("Format:", workbook["By month"]["B2"].number_format)
 ```
@@ -256,12 +263,14 @@ with tempfile.TemporaryDirectory() as folder:
 ```text
   month  category amount
 2026-01     Study  20.10
+2026-02       N/A  12.00
 2026-02     Study  60.20
 2026-02 Transport  45.00
 Same total as the tracker: True
-Expenses 60.2
+Expenses 12
 By category 45
-By month 105.2
+By month 117.2
+Description: =2+2 workshop s
 Table: ['ExpensesTable']
 Format: #,##0.00
 ```
@@ -271,5 +280,5 @@ Format: #,##0.00
 - **Fechas:** los dos límites pertenecen al período. Una fecha y un mes usan la misma función, así que la regla existe en un solo lugar.
 - **Edición:** un identificador desconocido es un error, y un cambio inválido conserva el gasto antiguo. El archivo guarda los identificadores y `next_id`: sin él, un número borrado podría volver con otro gasto después de recargar.
 - **Presupuestos:** el importe restante puede ser negativo y el porcentaje puede superar 100. Ocultarlo ocultaría justo lo que la persona necesita saber.
-- **pandas:** el importe entra como texto y se convierte en `Decimal`. La comparación final demuestra que el informe y el control de gastos coinciden.
-- **Excel:** el libro es una vista de los datos. El programa lo abre de nuevo y lee el último valor de cada hoja, que Excel guarda como número binario.
+- **pandas:** el importe entra como texto y se convierte en `Decimal`. `keep_default_na=False` mantiene como texto una categoría llamada `N/A`; sin él, pandas quitaría ese gasto de los totales. La comparación final demuestra que el informe y el control de gastos coinciden.
+- **Excel:** el libro es una vista de los datos. El programa lo abre de nuevo y lee el último valor de cada hoja, que Excel guarda como número binario. openpyxl escribiría como fórmula una descripción que empieza con `=`, así que el código la marca como texto.
