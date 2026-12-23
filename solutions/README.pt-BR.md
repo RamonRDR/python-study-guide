@@ -4,7 +4,16 @@
 
 Esta pasta tem uma solução de referência para os exercícios das aulas, nos três idiomas. Tente o exercício primeiro e abra a solução quando terminar ou quando travar. Cada página mostra o código completo, a saída real e os motivos.
 
-As aulas marcadas com "resposta na aula" já a mostram na seção do exercício.
+As aulas marcadas com "resposta na aula" já a mostram, ou têm um link para ela.
+
+## Primeiros passos
+
+- [Instalar o Python](getting-started/01-install-python/README.pt-BR.md)
+- [Configurar o VS Code](getting-started/02-configure-vscode/README.pt-BR.md)
+- [Executar seu primeiro programa](getting-started/03-run-your-first-program/README.pt-BR.md)
+- [Ambientes virtuais](getting-started/04-virtual-environments/README.pt-BR.md)
+- [Pacotes e gerenciamento de dependências](getting-started/05-packages-and-dependencies/README.pt-BR.md)
+- [Git e fundamentos do controle de versão](getting-started/06-git-and-version-control/README.pt-BR.md)
 
 ## Fundamentos
 
@@ -62,3 +71,83 @@ As aulas marcadas com "resposta na aula" já a mostram na seção do exercício.
 - [Marcadores de tarefas e acompanhamento técnico](comments-and-documentation/04-task-markers/README.pt-BR.md)
 - [Comentários versus Logging em Python](comments-and-documentation/05-comments-vs-logging/README.pt-BR.md)
 - [PEP 8 e legibilidade em Python](comments-and-documentation/06-pep8-and-readability/README.pt-BR.md)
+
+## Erros, Arquivos e Módulos
+
+- [Tratando Exceções com try, except, else e finally](errors-files-and-modules/01-try-except-else-finally/README.pt-BR.md)
+- [Levantando Exceções e Criando Exceções Personalizadas](errors-files-and-modules/02-raise-and-custom-exceptions/README.pt-BR.md)
+- [Abrindo Arquivos com Segurança com open() e with](errors-files-and-modules/03-open-and-with/README.pt-BR.md)
+- [Trabalhando com TXT, CSV e JSON](errors-files-and-modules/04-txt-csv-and-json/README.pt-BR.md)
+- [Organizando Código com Imports, Módulos e Pacotes](errors-files-and-modules/05-imports-modules-and-packages/README.pt-BR.md)
+
+## Biblioteca Padrão
+
+- [Trabalhando com Caminhos do Sistema de Arquivos Usando pathlib](standard-library/01-pathlib/README.pt-BR.md)
+- [Trabalhando com Datas e Cálculos de Tempo Usando datetime](standard-library/02-datetime/README.pt-BR.md)
+- [Controlando Contratos de Serialização e Decodificação JSON](standard-library/03-json/README.pt-BR.md)
+- [Controlando Dialetos CSV e Contratos de Texto Tabular](standard-library/04-csv/README.pt-BR.md)
+- [Projetando Pipelines de Logging e Contratos de Contexto em Runtime](standard-library/05-logging/README.pt-BR.md)
+- [Contêineres Especializados e Contratos de Coleções](standard-library/06-collections/README.pt-BR.md)
+- [Projetando Pipelines Lazy de Iteradores com itertools](standard-library/07-itertools/README.pt-BR.md)
+- [Projetando Contratos de Precisão e Arredondamento Decimal](standard-library/08-decimal/README.pt-BR.md)
+- [Projetando Operações de Sistema Operacional e Arquivos com os e shutil](standard-library/09-os-shutil/README.pt-BR.md)
+
+## Bibliotecas Externas
+
+- [pandas: Trabalhando com Dados Tabulares](external-libraries/01-pandas/README.pt-BR.md)
+- [openpyxl: Automatizando Workbooks do Excel](external-libraries/02-openpyxl/README.pt-BR.md)
+- [requests: Consumindo APIs HTTP](external-libraries/03-requests/README.pt-BR.md)
+- [pytest: Engenharia de Testes Automatizados](external-libraries/04-pytest/README.pt-BR.md)
+
+## Prática manual e engenharia de software
+
+- [Programação manual e depuração](manual-programming-practices/01-manual-coding-and-debugging/README.pt-BR.md)
+- [Desenvolvimento orientado por especificações](manual-programming-practices/02-specification-driven-development/README.pt-BR.md)
+- [Desenvolvimento orientado por testes](manual-programming-practices/03-test-driven-development/README.pt-BR.md)
+- [Fluxo profissional de Python](manual-programming-practices/04-professional-workflow/README.pt-BR.md)
+
+## Resolução de problemas e live coding
+
+- [Fundamentos de resolução de problemas](problem-solving-and-live-coding/01-problem-solving-fundamentals/README.pt-BR.md)
+- [Restrições e casos de borda](problem-solving-and-live-coding/02-constraints-and-edge-cases/README.pt-BR.md)
+- [Complexidade algorítmica](problem-solving-and-live-coding/03-algorithmic-complexity/README.pt-BR.md)
+- [Recursividade](problem-solving-and-live-coding/04-recursion/README.pt-BR.md)
+- [Algoritmos de busca](problem-solving-and-live-coding/05-searching-algorithms/README.pt-BR.md)
+- [Algoritmos de ordenação](problem-solving-and-live-coding/06-sorting-algorithms/README.pt-BR.md)
+- [Padrões de resolução de problemas](problem-solving-and-live-coding/07-problem-solving-patterns/README.pt-BR.md)
+- [Desafios de strings e números](../problem-solving-and-live-coding/08-strings-and-numbers/README.pt-BR.md) (resposta na aula)
+- [Desafios de coleções](../problem-solving-and-live-coding/09-collections/README.pt-BR.md) (resposta na aula)
+- [Desafios de funções e recursividade](../problem-solving-and-live-coding/10-functions-and-recursion/README.pt-BR.md) (resposta na aula)
+- [Desafios de busca e ordenação](../problem-solving-and-live-coding/11-searching-and-sorting/README.pt-BR.md) (resposta na aula)
+- [Desafios de algoritmos e complexidade](../problem-solving-and-live-coding/12-algorithms-and-complexity/README.pt-BR.md) (resposta na aula)
+- [Desafios de depuração](../problem-solving-and-live-coding/13-debugging-challenges/README.pt-BR.md) (resposta na aula)
+- [Desafios de refatoração](../problem-solving-and-live-coding/14-refactoring-challenges/README.pt-BR.md) (resposta na aula)
+- [Desafios mistos](../problem-solving-and-live-coding/15-mixed-challenges/README.pt-BR.md) (resposta na aula)
+- [Live coding cronometrado](../problem-solving-and-live-coding/16-timed-live-coding/README.pt-BR.md) (resposta na aula)
+
+## Preparação para entrevistas técnicas
+
+- [Entendendo entrevistas técnicas](technical-interview-preparation/01-understanding-technical-interviews/README.pt-BR.md)
+- [Live coding e tarefas take-home](technical-interview-preparation/02-live-coding-and-take-home/README.pt-BR.md)
+- [Revisão dos fundamentos de Python](technical-interview-preparation/03-python-fundamentals-review/README.pt-BR.md)
+- [Revisão de estruturas de dados e algoritmos](../technical-interview-preparation/04-data-structures-and-algorithms-review/README.pt-BR.md) (resposta na aula)
+- [Classes e objetos](technical-interview-preparation/05-classes-and-objects/README.pt-BR.md)
+- [Atributos, métodos e comportamento de objetos](technical-interview-preparation/06-attributes-methods-and-object-behavior/README.pt-BR.md)
+- [Herança, polimorfismo e composição](technical-interview-preparation/07-inheritance-polymorphism-and-composition/README.pt-BR.md)
+- [Encapsulamento, abstração e SOLID](technical-interview-preparation/08-encapsulation-abstraction-and-solid/README.pt-BR.md)
+- [Identidade de objetos, referências e cópias](technical-interview-preparation/09-object-identity-references-and-copying/README.pt-BR.md)
+- [Gerenciamento de memória em Python](technical-interview-preparation/10-python-memory-management/README.pt-BR.md)
+- [Iteradores, geradores e comprehensions](technical-interview-preparation/11-iterators-generators-and-comprehensions/README.pt-BR.md)
+- [Closures e decorators](technical-interview-preparation/12-closures-and-decorators/README.pt-BR.md)
+- [Gerenciadores de contexto](technical-interview-preparation/13-context-managers/README.pt-BR.md)
+- [Concorrência, paralelismo e GIL](technical-interview-preparation/14-concurrency-parallelism-and-the-gil/README.pt-BR.md)
+- [Revisão de exceções, testes e debugging](technical-interview-preparation/15-exceptions-testing-and-debugging-review/README.pt-BR.md)
+- [HTTP, REST e fundamentos de backend](technical-interview-preparation/16-http-rest-and-backend-fundamentals/README.pt-BR.md)
+- [Contratos de API, autenticação e autorização](technical-interview-preparation/17-api-contracts-authentication-and-authorization/README.pt-BR.md)
+- [Bancos de dados relacionais e SQL](technical-interview-preparation/18-relational-databases-and-sql/README.pt-BR.md)
+- [Joins, agregações e relacionamentos de dados](technical-interview-preparation/19-joins-aggregations-and-data-relationships/README.pt-BR.md)
+- [Transações, índices e segurança em SQL](technical-interview-preparation/20-transactions-indexes-and-sql-safety/README.pt-BR.md)
+- [Engenharia de software e decisões técnicas](technical-interview-preparation/21-software-engineering-and-technical-decisions/README.pt-BR.md)
+- [Banco de perguntas de entrevistas técnicas](../technical-interview-preparation/22-technical-interview-question-bank/README.pt-BR.md) (resposta na aula)
+- [Entrevistas comportamentais e internacionais](technical-interview-preparation/23-behavioral-and-international-interviews/README.pt-BR.md)
+- [Simulados de entrevistas e autoavaliação](../technical-interview-preparation/24-mock-interviews-and-self-assessment/README.pt-BR.md) (resposta na aula)
