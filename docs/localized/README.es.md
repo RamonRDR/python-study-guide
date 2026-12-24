@@ -23,9 +23,10 @@
   <a href="https://github.com/RamonRDR/terminal-cli-study-guide/blob/main/docs/localized/README.es.md"><img src="../assets/learning-hub/study-terminal-es.svg" alt="Estudia Terminal" width="207" height="34" /></a>
   <a href="https://github.com/RamonRDR/http-api-study-guide/blob/main/docs/localized/README.es.md"><img src="../assets/learning-hub/study-http-api-es.svg" alt="Estudia HTTP &amp; API" width="207" height="34" /></a>
   <a href="https://github.com/RamonRDR/fastapi-study-guide/blob/main/docs/localized/README.es.md"><img src="../assets/learning-hub/study-fastapi-es.svg" alt="Estudia FastAPI" width="207" height="34" /></a>
+  <a href="https://github.com/RamonRDR/software-testing-study-guide/blob/main/docs/localized/README.es.md"><img src="../assets/learning-hub/study-software-testing-es.svg" alt="Estudia Software Testing" width="207" height="34" /></a>
   <br/><sub>Guía actual: Python</sub>
 </p>
-<p align="center"><a href="../specs/learning-hub-foundation/related-guides.es.md">Temas de estudio relacionados: Python, Git, SQL, Terminal, HTTP &amp; API y FastAPI</a></p>
+<p align="center"><a href="../specs/learning-hub-foundation/related-guides.es.md">Temas de estudio relacionados: Python, Git, SQL, Terminal, HTTP &amp; API, FastAPI y Software Testing</a></p>
 <!-- learning-hub:end -->
 
 <p align="center"><sub>Creado y mantenido por Ramon Rodriguez</sub></p>
