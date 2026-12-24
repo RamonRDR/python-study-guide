@@ -74,4 +74,18 @@ Published FastAPI Study Guide v1.0.0. The optional references below connect publ
 | Tests with pytest | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/external-libraries/04-pytest/README.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m07/test-client/README.md) |
 | Independent integration contracts | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.md) |
 
+Published Software Testing Study Guide v1.0.0. The optional references below connect published Python v2.0.0 topics to published Software Testing content; all guides remain independently usable and nothing here changes frozen lessons, manifests or tags.
+
+| Topic | Python source (v2.0.0) | Software Testing complement (v1.0.0) |
+| --- | --- | --- |
+| Virtual environments | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/getting-started/04-virtual-environments/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m00/python-environment/README.md) |
+| First tests with pytest | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/external-libraries/04-pytest/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m00/first-test/README.md) |
+| Testing exceptions | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/errors-files-and-modules/02-raise-and-custom-exceptions/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m01/testing-exceptions/README.md) |
+| Setup and cleanup | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/technical-interview-preparation/13-context-managers/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m03/setup-and-cleanup/README.md) |
+| CSV files | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/04-csv/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m05/files-and-csv/README.md) |
+| Debugging | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/01-manual-coding-and-debugging/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m06/debugging-with-pdb/README.md) |
+| Logging | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/standard-library/05-logging/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m06/logs-and-captured-output/README.md) |
+| Test-driven development | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/manual-programming-practices/03-test-driven-development/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m08/tdd-cycle/README.md) |
+| Independent integration contracts | [Python](https://github.com/RamonRDR/python-study-guide/blob/v2.0.0/docs/specs/learning-hub-foundation/integration-contract.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/docs/adr/0007-integration-contract.md) |
+
 Verify release destinations, language parity and canonical integrity before each update. For the future web consumer, use approved content SHAs and independent contracts, not these presentation links.
